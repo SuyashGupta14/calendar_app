@@ -408,7 +408,7 @@ export default function NotesPanel({
                 {/* Action buttons — show on hover */}
                 {editingId !== note.id && (
                   <div
-                    className="opacity-0 group-hover:opacity-100"
+                     className="opacity-100 lg:opacity-0 lg:group-hover:opacity-100"
                     style={{
                       position: "absolute",
                       top: 10,
